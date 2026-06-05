@@ -59,4 +59,9 @@ public interface INursingLevelService
      * @return 结果
      */
     public int deleteNursingLevelById(Long id);
+    /*
+    * 查询所有护理等级
+    * */
+    List<NursingLevel> listAll();
+
 }

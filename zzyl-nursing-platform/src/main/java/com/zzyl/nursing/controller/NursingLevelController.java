@@ -34,6 +34,15 @@ public class NursingLevelController extends BaseController
     @Autowired
     private INursingLevelService nursingLevelService;
 
+
+    /*
+    *  查询所有护理等级
+    * */
+    @GetMapping("/listAll")
+    public AjaxResult listAll(){
+        return success(nursingLevelService.listAll());
+    }
+
     /**
      * 查询护理等级列表
      */

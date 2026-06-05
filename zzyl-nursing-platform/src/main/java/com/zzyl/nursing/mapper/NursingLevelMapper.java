@@ -4,6 +4,7 @@ import java.util.List;
 import com.zzyl.nursing.domain.NursingLevel;
 import com.zzyl.nursing.vo.NursingLevelVo;
 import org.apache.ibatis.annotations.Mapper;
+import org.apache.ibatis.annotations.Select;
 
 /**
  * 护理等级Mapper接口
@@ -61,4 +62,9 @@ public interface NursingLevelMapper
      * @return 结果
      */
     public int deleteNursingLevelByIds(Long[] ids);
+    /*
+    * 查询所有护理等级
+    * */
+    @Select("select * from nursing_level where status = 1")
+    List<NursingLevel> listAll();
 }

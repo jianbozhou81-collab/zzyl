@@ -136,3 +136,8 @@ oss:
   accessKeyId: ${OSS_ACCESS_KEY_ID}
   accessKeySecret: ${OSS_ACCESS_KEY_SECRET}
   bucketName: java-web-oss123
+# deepseek密钥与id
+deepseek:
+  baseUrl: https://api.deepseek.com/chat/completions
+  apiKey: sk-40ff286d6c974d75b917683054900b90
+  model: deepseek-chat

@@ -94,4 +94,13 @@ public class NursingLevelServiceImpl implements INursingLevelService
     {
         return nursingLevelMapper.deleteNursingLevelById(id);
     }
+
+    /**
+     * 查询所有护理等级
+     * @return
+     */
+    @Override
+    public List<NursingLevel> listAll() {
+        return nursingLevelMapper.listAll();
+    }
 }
